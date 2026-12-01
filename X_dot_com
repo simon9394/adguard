@@ -42,6 +42,6 @@ x.com##[data-testid="sidebarColumn"] >* >* >* >* >* >:has([data-testid="super-up
 ! X - Remove "More From This Author" - https://www.reddit.com/r/uBlockOrigin/comments/1v2gxir/xcom_formerly_twitter_how_to_remove_more_from/ 
 x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"]:has(>div>div>div>h2):has(+div+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div:has(+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div:has(+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div:has(+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div+div:has(>div>div>[href^="/i/user/"]))
 
-!X - Remove newly injected tabs next to "For you"
+! X - Remove newly injected tabs next to "For you"
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^NFL$/i))
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^College Football$/i))
