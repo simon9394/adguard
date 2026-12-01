@@ -39,5 +39,8 @@ x.com###layers>div:last-of-type:has-text(Switch to the app)
 ! Everything in the sidebar except Search, Footer and Relevant people
 x.com##[data-testid="sidebarColumn"] >* >* >* >* >* >:has([data-testid="super-upsell-UpsellCardRenderProperties"], [data-testid="news_sidebar"], [role="region"], [href^="/i/connect_people"], [href^="https://grok.com"], [href="/i/premium_sign_up"])
 
+!New Tabs next to "For you"
+x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^NFL$/i))
+x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^College Football$/i))
 ! X - Remove "More From This Author" - https://www.reddit.com/r/uBlockOrigin/comments/1v2gxir/xcom_formerly_twitter_how_to_remove_more_from/ 
 x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"]:has(>div>div>div>h2):has(+div+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div:has(+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div:has(+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div:has(+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div+div:has(>div>div>[href^="/i/user/"]))
