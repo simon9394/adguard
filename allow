@@ -12,146 +12,31 @@
 !----------------------------------------
 !Web
 !----------------------------------------
-!AliExpress
-@@||ali.ski^
-@@||s.click.aliexpress.com^
 
-!Apple Podcast
-@@||chtbl.com^
-
-!Autozone change store location
-@@||liveapi.yext.com^
-
-!Beacon Health (JL)
-@@||beaconhealthoptions.com^
-
-!Bestbuy
-@@||bestbuy.com.ssl.sc.omtrdc.net^
-@@||bestbuy.demdex.net^
-
-!Costco
-@@||smetrics.costco.com^
-
-!Discord
-@@||media.discordapp.net^
-@@||images-ext-1.discordapp.net^
-
-!Etrade
-@@||manifest.localytics.com^
-@@||manifest.53.localytics.com^
-
-!Home Depot
-@@||cdn.quantummetric.com^
-@@||customer.homedepot.com^
-@@||h-homedepot.online-metrix.net^
-@@||homedepot.tt.omtrdc.net^
-@@||weeklycirculars.homedepot.com^
-
-!Hoopla
-@@||hoopladigital.com^
-
-!Lenovo
-@@||bluecore.com^
-
-!NY.gov
-@@||click.pstmrk.it^
-
-!Rapidgator CAPTCHA code
-@@||api-secure.solvemedia.com^
-
-!Samsung
-@@||js.datadome.co^
-
-!Target
-@@||img9.target.com^
-@@||h-target.online-metrix.net^
-
-!Twitter
-@@||pbs.twimg.com^
-@@||t.co^
-
-!TravelZoo
-@@||servedby.flashtalking.com^
-
-!vChannel
-@@||feeder.ocry.com^
-@@||rss.ikwb.com^
-
-!Vera Bradley
-@@||d26opx5dl8t69i.cloudfront.net^
-@@||rfksrv.com^
-
-!Verizon online chat via web & app
-@@||sdk.asapp.com^
-@@||verizon.asapp.com^
-
-!Yahoo Finance
-@@||m.yap.yahoo.com^
-
-!Zillow
-@@||captcha.px-cdn.net^
-@@||collector-pxhyx10rg3.perimeterx.net^
-@@||collector-pxhyx10rg3.px-cloud.net^
-@@||px-conf.perimeterx.net^
 
 !----------------------------------------
 !General
 !----------------------------------------
-@@||app.link^
-!Unblock images in reviews on various sites
-@@||photos-us.bazaarvoice.com^
+
 
 !----------------------------------------
 !Banks
 !----------------------------------------
-@@||analytics.robinhood.com^
-@@||citicorpcreditservic.tt.omtrdc.net^
-@@||content22.citicards.com^
-@@||content22.online.citi.com^
-@@||go.ml.com^
-!Chase Fraud Prevention
-@@||tracking.csgipe.com^
-@@||wise.com^$important
+
 
 !----------------------------------------
 !Streaming
 !----------------------------------------
-@@||customerevents.netflix.com^
-@@||ichnaea.netflix.com^
-@@||telegraph.api.hbo.com^
-@@||wl.spotify.com^
+
 
 !----------------------------------------
 !Email
 !----------------------------------------
-!Unblock various email images
-@@||exacttarget.com.edgekey.net^
-
-!Unblock Costco email images and tracking info
-@@||email-tracking.infobip.com^
-@@||tracking.costco.com^
-
-!Unblock Etrade email images
-@@||image.e.etradefinancial.com^
-
-!Unblock Home Depot email images
-@@||assets.micpn.com^
-
-!Unblock Macy email images
-@@||static.cdn.responsys.net^
-!Unsubscribe Emails
-@@||sendgrid.net^
-
-!Unblock varioius sites to unsubscribe email
-@@||t.eloqua.com^
-@@||s7.exacttarget.com^
 
 !----------------------------------------
 !Amazon
 !----------------------------------------
-@@||kinesis.us-east-1.amazonaws.com^
-!Android app
-@@||aan.amazon.com^
+
 
 !----------------------------------------
 !Google
