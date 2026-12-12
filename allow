@@ -12,7 +12,24 @@
 !----------------------------------------
 !Web
 !----------------------------------------
+!Autozone change store location
+@@||liveapi.yext.com^
 
+!Bestbuy
+@@||bestbuy.demdex.net^
+
+!Costco
+@@||smetrics.costco.com^
+
+!Etrade
+@@||manifest.localytics.com^
+@@||manifest.53.localytics.com^
+
+!Home Depot
+@@||cdn.quantummetric.com^
+
+!Lenovo
+@@||bluecore.com^
 
 !----------------------------------------
 !General
@@ -27,15 +44,19 @@
 !----------------------------------------
 !Streaming
 !----------------------------------------
-
+@@||customerevents.netflix.com^
+@@||ichnaea.netflix.com^
 
 !----------------------------------------
 !Email
 !----------------------------------------
 
+
+
 !----------------------------------------
 !Amazon
 !----------------------------------------
+
 
 
 !----------------------------------------
