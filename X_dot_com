@@ -8,11 +8,25 @@ x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"
 x.com##button[role="tab"]:has(img[src*="nfl-channel-icon"])
 x.com#?#button[role="tab"]:has(span:has-text(/College Football/i))
 
-! X - New filters 12/19/26
+! X - From Reddit - 12/19/26
 x.com##[data-key^="tweetdetailrelatedtweets"]
 x.com##[data-key^="who-to-follow"]
-x.com##section:has(h2:has-text(NFL))
-x.com##section:has(h2:has-text(Subscribe to Premium))
-x.com##section:has(h2:has-text(Today’s News))
-x.com##section:has(h2:has-text(What’s happening))
-x.com##section:has(h2:has-text(Who to follow))
+
+! =================================
+! X / Twitter - Hide sidebar panels
+! =================================
+
+! Hide "Who to follow" and "You might like"
+x.com##section:has([data-who-to-follow])
+
+! What's happening
+x.com##section:has(a[href="/explore"])
+
+! Subscribe to Premium
+x.com##section:has(a[href="/i/premium_sign_up"])
+
+! Today's News
+x.com##section:has(a[href^="/i/trending/"])
+
+! NFL
+x.com##section[aria-labelledby]:has(a[href^="/i/nfl/game/"])
