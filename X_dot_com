@@ -8,9 +8,10 @@ x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"
 x.com##button[role="tab"]:has(img[src*="nfl-channel-icon"])
 x.com#?#button[role="tab"]:has(span:has-text(/College Football/i))
 
-! X - From Reddit - 12/19/26
+! X - From Reddit - on or after 12/19/26
 x.com##[data-key^="tweetdetailrelatedtweets"]
 x.com##[data-key^="who-to-follow"]
+x.com##li:has(a[id$="-promoted"])
 
 ! =================================
 ! X / Twitter - Hide sidebar panels
