@@ -141,6 +141,7 @@ www.collinsdictionary.com##[data-google-query-id]
 ! --------------------------------------------------
 ! Reddit
 ! --------------------------------------------------
+www.reddit.com###desktop-dynamic-upsell-dialog
 www.reddit.com##.community-highlight-carousel
 www.reddit.com##.left-sidebar
 www.reddit.com##.recommendation-overlay
