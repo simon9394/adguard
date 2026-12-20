@@ -46,6 +46,13 @@ x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^NFL$/i))
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^College Football$/i))
 
-! X - Remove who to follow
+! X - New filters that work
 x.com##[data-key^="who-to-follow"]
 x.com##[data-key^="tweetdetailrelatedtweets"]
+
+x.com##section:has(h2:has-text(Subscribe to Premium))
+x.com##section:has(h2:has-text(Today’s News))
+x.com##section:has(h2:has-text(What’s happening))
+x.com##section:has(h2:has-text(NFL))
+x.com##section:has(h2:has-text(Who to follow))
+
