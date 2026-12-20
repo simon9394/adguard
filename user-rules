@@ -45,6 +45,7 @@ facebook.com##div.html-div:has(a[href^="https://l.facebook.com/l.php?"])
 ! --------------------------------------------------
 ! Google
 ! --------------------------------------------------
+||accounts.google.com/gsi/*$xhr,script,3p
 ||accounts.google.com/gsi/iframe/select$subdocument
 
 ! --------------------------------------------------
