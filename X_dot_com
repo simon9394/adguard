@@ -45,3 +45,7 @@ x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"
 ! X - Remove newly injected tabs next to "For you"
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^NFL$/i))
 x.com##div[role="presentation"]:has(> div[role="tab"] span:has-text(/^College Football$/i))
+
+! X - Remove who to follow
+x.com##[data-key^="who-to-follow"]
+x.com##[data-key^="tweetdetailrelatedtweets"]
