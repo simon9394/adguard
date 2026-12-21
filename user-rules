@@ -119,8 +119,11 @@ slickdeals.net##.welcomeToast
 slickdeals.net##[aria-modal]
 
 ! --------------------------------------------------
-! Collins Dictionary
+! Dictionaries
 ! --------------------------------------------------
+www.collinsdictionary.com##.assistant-pwa-bar
+www.collinsdictionary.com##.ai-widget-closed.ai-widget
+www.collinsdictionary.com##.fullPage
 www.collinsdictionary.com###ad_topslot
 www.collinsdictionary.com###onetrust-consent-sdk
 www.collinsdictionary.com###stickyslot_container
@@ -137,6 +140,12 @@ www.collinsdictionary.com##.socialButtons
 www.collinsdictionary.com##.specialQuiz
 www.collinsdictionary.com##[data-google-container-id]
 www.collinsdictionary.com##[data-google-query-id]
+
+www.merriam-webster.com##.additional-content-area
+www.merriam-webster.com##.fixed-wrapper
+www.merriam-webster.com##.home-redesign-layout
+www.merriam-webster.com##.toupee-banner-link
+www.merriam-webster.com##.vocab-builder-cta-btn-container
 
 ! --------------------------------------------------
 ! Reddit
