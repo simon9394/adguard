@@ -121,6 +121,12 @@ slickdeals.net##[aria-modal]
 ! --------------------------------------------------
 ! Dictionaries
 ! --------------------------------------------------
+dictionary.cambridge.org##.flx-g_10
+dictionary.cambridge.org##.lp-s_25
+dictionary.cambridge.org##.lt2s
+dictionary.cambridge.org##.wordlist-add-button
+dictionary.cambridge.org##.x.pr
+
 www.collinsdictionary.com###ad_topslot
 www.collinsdictionary.com##.ai-widget-closed.ai-widget
 www.collinsdictionary.com##.assistant-pwa-bar
@@ -142,10 +148,16 @@ www.collinsdictionary.com##[data-google-container-id]
 www.collinsdictionary.com##[data-google-query-id]
 
 www.merriam-webster.com##.additional-content-area
+www.merriam-webster.com##.below-def-ad
 www.merriam-webster.com##.fixed-wrapper
 www.merriam-webster.com##.home-redesign-layout
+www.merriam-webster.com##.tbgads-anchor-slot-wrap
 www.merriam-webster.com##.toupee-banner-link
 www.merriam-webster.com##.vocab-builder-cta-btn-container
+
+www.thefreedictionary.com###footer
+www.thefreedictionary.com###sidebar
+www.thefreedictionary.com##.content-holder > aside
 
 ! --------------------------------------------------
 ! Reddit
