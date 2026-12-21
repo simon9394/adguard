@@ -157,8 +157,10 @@ www.merriam-webster.com##.vocab-builder-cta-btn-container
 
 www.thefreedictionary.com###footer
 www.thefreedictionary.com###headerBlock
+www.thefreedictionary.com###loginBlock
 www.thefreedictionary.com###sidebar
 www.thefreedictionary.com##.content-holder > aside
+www.thefreedictionary.com##.hpCont
 
 ! --------------------------------------------------
 ! Reddit
