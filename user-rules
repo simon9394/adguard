@@ -121,22 +121,23 @@ slickdeals.net##[aria-modal]
 ! --------------------------------------------------
 ! Dictionaries
 ! --------------------------------------------------
-www.collinsdictionary.com##.assistant-pwa-bar
-www.collinsdictionary.com##.ai-widget-closed.ai-widget
-www.collinsdictionary.com##.fullPage
 www.collinsdictionary.com###ad_topslot
-www.collinsdictionary.com###onetrust-consent-sdk
-www.collinsdictionary.com###stickyslot_container
+www.collinsdictionary.com##.ai-widget-closed.ai-widget
+www.collinsdictionary.com##.assistant-pwa-bar
+www.collinsdictionary.com##.background-white
 www.collinsdictionary.com##.cB-hook
 www.collinsdictionary.com##.cB-q
 www.collinsdictionary.com##.cB-u
 www.collinsdictionary.com##.cB-v
 www.collinsdictionary.com##.collinsVideos
+www.collinsdictionary.com###onetrust-consent-sdk
 www.collinsdictionary.com##.pB-quiz
 www.collinsdictionary.com##.parallax-container
+www.collinsdictionary.com##.pb-20
 www.collinsdictionary.com##.res_cell_right
 www.collinsdictionary.com##.socialButtons
 www.collinsdictionary.com##.specialQuiz
+www.collinsdictionary.com###stickyslot_container
 www.collinsdictionary.com##[data-google-container-id]
 www.collinsdictionary.com##[data-google-query-id]
 
