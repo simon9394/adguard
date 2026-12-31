@@ -10,5 +10,6 @@ x.com##[role="tab"]:has-text(/^NFL$/)
 ! Remove College Football tab
 x.com##[role="tab"]:has-text(/College Football/i)
 
-! Sidebar
-x.com##.r-1ifxtd0
+! Sidebar cards
+x.com##div.r-1udh08x.r-1ifxtd0.r-rs99b7.r-1phboty.r-1867qdf.r-1kqtdi0.r-kemksi.css-g5y9jx
+x.com##.r-1wioyrx.r-1udh08x.r-1ifxtd0.r-rs99b7.r-1phboty.r-1867qdf.css-g5y9jx
