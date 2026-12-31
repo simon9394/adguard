@@ -4,30 +4,11 @@
 ! X - Remove "More From This Author" - https://www.reddit.com/r/uBlockOrigin/comments/1v2gxir/xcom_formerly_twitter_how_to_remove_more_from/ 
 x.com##[aria-label="Timeline: Conversation"]>div>:is([data-testid="cellInnerDiv"]:has(>div>div>div>h2):has(+div+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div:has(+div+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div:has(+div+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div:has(+div>div>div>[href^="/i/user/"]), [data-testid="cellInnerDiv"]:has(>div>div>div>h2)+div+div+div+div:has(>div>div>[href^="/i/user/"]))
 
-! X - Remove newly injected tabs next to "For you"
-x.com##button[role="tab"]:has(img[src*="nfl-channel-icon"])
-x.com#?#button[role="tab"]:has(span:has-text(/College Football/i))
+! Remove NFL tab
+x.com##[role="tab"]:has-text(/^NFL$/)
 
-! X - From Reddit - on or after 12/19/26
-x.com##[data-key^="tweetdetailrelatedtweets"]
-x.com##[data-key^="who-to-follow"]
-x.com##li:has(a[id$="-promoted"])
+! Remove College Football tab
+x.com##[role="tab"]:has-text(/College Football/i)
 
-! =================================
-! X / Twitter - Hide sidebar panels
-! =================================
-
-! Hide "Who to follow" and "You might like"
-x.com##section:has([data-who-to-follow])
-
-! What's happening
-x.com##section:has(a[href="/explore"])
-
-! Subscribe to Premium
-x.com##section:has(a[href="/i/premium_sign_up"])
-
-! Today's News
-x.com##section:has(a[href^="/i/trending/"])
-
-! NFL
-x.com##section[aria-labelledby]:has(a[href^="/i/nfl/game/"])
+! Sidebar
+x.com##.r-1ifxtd0
